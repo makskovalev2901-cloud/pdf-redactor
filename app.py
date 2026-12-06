@@ -73,6 +73,7 @@ btn = tk.Button(root, text="Выбрать папку и обработать", 
 btn.pack(pady=15, ipadx=10, ipady=5)
 progress = ttk.Progressbar(root, orient="horizontal", length=400, mode="determinate")
 progress.pack(pady=10)
+
 log_text = tk.Text(root, height=10, width=60)
 log_text.pack(pady=10)
 root.mainloop()
